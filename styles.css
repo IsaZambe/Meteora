@@ -1,0 +1,21 @@
+.texto-menor {
+    font-size: 13px;
+}
+
+.divs-facilidades {
+    width: 325px;
+}
+
+.mx-xxl-5 {
+    margin-left: 10rem !important; 
+    margin-right: 10rem !important;
+}
+
+.btn-primary {
+    background-color: #9353FF;
+    border: none
+}
+
+.text-color {
+    color: #DAFF01;
+}
